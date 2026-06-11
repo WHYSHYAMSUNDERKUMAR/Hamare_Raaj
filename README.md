@@ -87,7 +87,6 @@ Messages automatically delete ho jaate hain set time ke baad —
 
 ## 👨‍💻 Developer
 
-=======
 Developed with 💖 by **[Shyam Sunder Kumar](https://shyamsunder.xyz)**
 
 
