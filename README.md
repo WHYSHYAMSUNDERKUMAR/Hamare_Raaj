@@ -79,10 +79,20 @@ Messages automatically delete ho jaate hain set time ke baad —
 
 ## 📸 Screenshots
 
-| Lock Screen | Chat | Video Call | Dark Mode |
-|---|---|---|---|
-| *(add karo)* | *(add karo)* | *(add karo)* | *(add karo)* |
+### 🔐 Lock Screen
+![Lock Screen](image/login ui.png)
 
+### 💬 Chat UI
+![Chat UI](image/chat ui.png)
+
+### 📹 Video Call
+![Video Call](image/video call ui.png)
+
+### 🌙 Dark Mode
+![Dark Mode](image/all details.png)
+
+### 👤 Profile Edit
+![Profile Edit](image/profile edit ui.png)
 ---
 
 ## 👨‍💻 Developer
